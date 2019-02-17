@@ -16,4 +16,5 @@ export interface Contact {
   base64Avatar: string;
   userId: number;
   base64PublicKey: string;
+  sync: boolean;
 }
