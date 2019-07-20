@@ -16,6 +16,7 @@ export interface Message {
   toId: string;
   timestamp?: Date,
   text: string,
+  filename?: string,
   send: boolean,
   received: boolean
 }
