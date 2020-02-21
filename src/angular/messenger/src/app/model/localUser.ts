@@ -11,7 +11,7 @@
    limitations under the License.
  */
 export interface LocalUser {
-  localId?: number;
+  id?: number;
   createdAt: Date;
   username: string;
   hash: string;
