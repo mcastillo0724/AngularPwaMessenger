@@ -10,6 +10,8 @@
    See the License for the specific language governing permissions and
    limitations under the License.
  */
+/* eslint-disable @typescript-eslint/naming-convention */
+
 export class Constants {
   static readonly IMAGE_TYPE = 'image/jpeg';
   static readonly IMAGE_PREFIX = 'data:'+Constants.IMAGE_TYPE+';base64,';
