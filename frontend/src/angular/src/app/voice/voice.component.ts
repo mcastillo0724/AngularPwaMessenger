@@ -10,7 +10,7 @@
    See the License for the specific language governing permissions and
    limitations under the License.
  */
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ElementRef, ViewChild } from '@angular/core';
 
 @Component({
   selector: 'app-voice',
@@ -18,8 +18,12 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./voice.component.scss']
 })
 export class VoiceComponent implements OnInit {
+  @ViewChild('caller_video') callerVideo: ElementRef;
+  @ViewChild('called_video') calledVideo: ElementRef;
+  
   callerVideoActivated = false;
   calledVideoActivated = false;
+  
   constructor() { }
 
   ngOnInit(): void {
