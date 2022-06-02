@@ -23,6 +23,8 @@ export class VoiceComponent implements OnInit {
   
   callerVideoActivated = false;
   calledVideoActivated = false;
+  callerMuted = false;
+  calledMuted = false;
   
   constructor() { }
 
