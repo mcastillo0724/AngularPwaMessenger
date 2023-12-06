@@ -23,4 +23,5 @@ export class MyUser {
   privateKey: string;
   userId: string;
   salt: string;
+  contacts?: string[];
 }
