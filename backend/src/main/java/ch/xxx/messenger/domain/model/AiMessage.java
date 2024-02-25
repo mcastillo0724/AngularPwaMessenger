@@ -22,6 +22,14 @@ public class AiMessage implements Message {
 	private String content;
 	private Map<String,Object> properties = new HashMap<>();
 	private MessageType messageType;
+	
+	public AiMessage() {}
+	
+	public AiMessage(String content, Map<String,Object> properties, String messageType) {
+		this.content = content;
+		this.properties = properties != null ? properties : this.properties;
+		this.messageType = MessageType.fromValue(messageType);
+	}
 
 	public void setContent(String content) {
 		this.content = content;
